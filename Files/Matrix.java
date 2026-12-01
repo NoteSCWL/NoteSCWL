@@ -1,4 +1,3 @@
-// Make class and import scanner
 import java.util.Scanner;
 public class Matrix {
     public static void main(String[] args) {
@@ -7,40 +6,38 @@ public class Matrix {
         do {
         int[][] matrix = new int[3][3];
         for (int r = 0; r < matrix.length; r++) {
-            for ( int c = 0; c < matrix[r].length; c++) {
-                System.out.print("Enter a number for [" + r + "][" + c + "]: ");
+            for (int c = 0; c < matrix.length; c++) {
+                System.out.print("Enter number for [" + r + "][" + c + "]: ");
                 matrix[r][c] = sc.nextInt();
             }
         }
-        int[] csum = new int[3];
-        System.out.println("                 Array              \n                                    Row Sum");
+        int csum = 0, diagsum1 = 0, diagsum2= 0;
+        System.out.println("------------------------------ARRAY------------------------------\n                                                        Row Sum:          \n");
         for (int r = 0; r < matrix.length; r++) {
             int rsum = 0;
-            for ( int c = 0; c < matrix[r].length; c++) {
+            for (int c = 0; c < matrix[r].length; c++) {
+                System.out.printf("%15d", matrix[r][c]);
                 rsum += matrix[r][c];
-                csum[c] += matrix[r][c];
-                System.out.printf("%10d", matrix[r][c]);
             }
-            System.out.printf("%10d", rsum);
-            System.out.println();
+            System.out.print("               " + rsum + "\n");
+            }
+        System.out.println("------------------------------------------------------------------------------\nColumn Sum:");
+        for (int c = 0; c < matrix[0].length; c++) {
+            csum = 0;
+            for (int r = 0; r < matrix.length; r++) {
+                csum += matrix[r][c];
+            }
+            System.out.printf("%15d", csum);
         }
-        System.out.println();
-            System.out.printf("%12s", "Column sum:");
-            System.out.println();
-            for (int c = 0; c < 3; c++) {
-                System.out.printf("%10d", csum[c]);
-            }
-            System.out.println("\n======================================================");
-            int diagsum1 = 0, diagsum2 = 0;
-            for (int i = 0; i < 3; i++) {
-                diagsum1 += matrix[i][i];
-                diagsum2 += matrix[i][2 - i];
-            }
-            System.out.println("Diagonal Sum 1: " + diagsum1 + "\nDiagonal Sum 2: " + diagsum2);
-        System.out.print("\nTry Again [Y|N]: ");
-                repeat = sc.next();
-        } while (repeat.equalsIgnoreCase("y") &&
-                !repeat.equalsIgnoreCase("n"));
-     sc.close();
+        System.out.println("\n------------------------------------------------------------------------------");
+        for (int i = 0; i < 3; i++) {
+            diagsum1 += matrix[i][i];
+            diagsum2 += matrix[i][2 - i];
+        }
+        System.out.println("Diagonal Sum1: " + diagsum1 + "\nDiagonal Sum2: " + diagsum2 + "\n-------------------------------------------------------------------------------");
+            System.out.print("Try again? (Y/N): ");
+            repeat = sc.next();
+        } while (repeat.equalsIgnoreCase("Y") && !repeat.equalsIgnoreCase("N"));
+    sc.close();
     }
 }
