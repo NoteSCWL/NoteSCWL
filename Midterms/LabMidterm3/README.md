@@ -1,7 +1,14 @@
-# 1. Intro – This lab activity was meant to teach us how to use three dimensional arrays easier and more effectively.
-# 2. Problem – Make a program that uses 2 for loops to access and index a three dimensional array and its elements and then print out the elements being the section, student, and their subject grades. We then calculate the average of each student grade and their sections
-# 3. Algorithm – the program initializes the array first and then uses a for loop for you to input all the elements into each index of the array, it then creates variables for the averages and then prints out the list/sheet with all the requirements.
-# 4. JAVA SOURCE CODE IS IN THE FILES
-# 5. OUTPUTS ARE IN THE FILES AS WELL
-# 6. Explanation - Important lines of code here are the scanner and the 2 for loops in which we used them to actually use the three dimensional array itself. We also used an if else if statement to put the iterations of the subject and correlate them with a name for said subject. We then have 2 new variables being their student totals and section totals and we divide them by how many variables each variable has.
-# 7. Reflection - I learned how to correlate variables with other names and their things, it was pretty hard but I made it possible, I recognize that other students had different ways of accomplishing the task and mine seemed to differ.
+
+# 1. Intro - This lab activity was meant to teach us how to create and use methods in Java to make a program more organized, efficient, and easier to understand. It also helped us understand how to pass values between methods and use them to perform different operations.
+
+# 2. Problem - Create a Java program that accepts a student's information, including their student number, name, year level, and course. The program must also accept three grades, calculate their average, determine whether the student passed or failed, and display their equivalent grade based on the user's choice between letter and numerical grading systems.
+
+# 3. Algorithm - The program first asks the user to input their personal and academic information. It then collects three grades and asks the user to choose between letter or numerical grade equivalents. After gathering the inputs, the program calls different methods to display the student's information, calculate the average, determine the remarks, and identify the corresponding grade equivalent using conditional statements and a switch case.
+
+# 4. JAVA SOURCE CODE - The Java source code is provided in the files.
+
+# 5. OUTPUTS - The program outputs are provided in the files.
+
+# 6. Explanation - The important parts of the code are the different methods created to perform specific tasks. The getAverage() method calculates the average of the three grades, while getRemarks() uses an if-else statement to determine whether the student passed or failed. The studInfo() method displays the student's information, and displayResult() presents the calculated average and remarks. Lastly, the getEquiv() method uses a switch statement together with if-else conditions to determine the letter or numerical grade equivalent depending on the user's choice. These methods make the program more organized because each one has its own purpose and can be called whenever needed.
+
+# 7. Reflection - I learned how to create and use different methods in Java and how each method can perform a specific task within a program. At first, understanding how to pass variables and values between methods was a bit challenging, but I eventually understood how they work together to produce the desired output. I also learned how to use conditional statements and switch cases to make decisions based on the user's input. Overall, this activity helped me improve my understanding of methods and how they can make a program more organized, reusable, and easier to manage.
