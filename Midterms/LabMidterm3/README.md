@@ -4,9 +4,8 @@
 
 # 3. Algorithm - Initially the program requests information relating to both the user and their studies. It then takes in 3 marks – and asks the user whether they would like to view letter or numeric grade equivalents. Various methods are subsequently used by the program to print out student details, work out the average mark and assess whether a student has passed or failed. Lastly, another method is used to assess a students grade equivalent (again using if-else and switch constructs to do this – depending on which option the user selects).
 
-# 4. Java Source Code - See files for source code.
-
-# 5. Program Outputs - See files for outputs.
+# 4. JAVA SOURCE CODE IS IN THE FILES
+# 5. OUTPUTS ARE IN THE FILES AS WELL
 
 # 6. Explanation - Various methods were developed (within the code) to undertake particular functions. For example, the getAverage() method works out the average of 3 marks entered. The getRemarks() method assesses if a student has passed or failed (using if-else). The studInfo() method prints out student details. The displayResult() method shows both the average mark and assessment (passed/failed) for a student. Finally, the getEquiv() method utilises both switch and if-else constructs to assess what letter (or numeric) grade equivalent relates to a student’s marks (depending on user selection). By using these methods, the program remains well structured as each method carries out a particular function – and can be accessed at relevant times to fulfil particular requirements.
 
