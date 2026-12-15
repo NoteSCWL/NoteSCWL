@@ -3,11 +3,11 @@
 
 
 
-# 3. Problem - Set up a Java project (called JavaProject1) and within this create a package (MyPackage) and class (MyClass). Within MyClass define five methods – for example to convert between temperatures, determine if a number is even, convert inches to centimetres and calculate the area of a rectangle. Also define another method (addRangeOfNumbers) which utilises recursion to add together a series of numbers. Finally create another java file called App.java which imports your previously defined package and provides a menu for users to select and execute any of the methods in MyClass. Ensure that you also implement a try-catch block to process incorrect user input.
+# 2. Problem - Set up a Java project (called JavaProject1) and within this create a package (MyPackage) and class (MyClass). Within MyClass define five methods – for example to convert between temperatures, determine if a number is even, convert inches to centimetres and calculate the area of a rectangle. Also define another method (addRangeOfNumbers) which utilises recursion to add together a series of numbers. Finally create another java file called App.java which imports your previously defined package and provides a menu for users to select and execute any of the methods in MyClass. Ensure that you also implement a try-catch block to process incorrect user input.
 
 
 
-# 4. Algorithm - Initially the package and class is created (with the five methods included). App.java then imports this class and presents a menu (with five menu items plus an option to exit). Based on the user’s menu selection, the program requests any relevant information from the user and executes the appropriate method (from MyClass). A switch statement is used to determine which method to execute. Again, a try-catch block is used to process incorrect data entry. The program loops back to re-display the menu until the user selects option 0 to exit.
+# 3. Algorithm - Initially the package and class is created (with the five methods included). App.java then imports this class and presents a menu (with five menu items plus an option to exit). Based on the user’s menu selection, the program requests any relevant information from the user and executes the appropriate method (from MyClass). A switch statement is used to determine which method to execute. Again, a try-catch block is used to process incorrect data entry. The program loops back to re-display the menu until the user selects option 0 to exit.
 
 
 
